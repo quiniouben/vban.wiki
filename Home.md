@@ -10,8 +10,8 @@ This wiki's first intent is to have a flexible way to give some news and communi
 
 # Important and latest news
 
-* **2018-05-11:** A few improvements about latency in alsa and jack backends
 * **2018-10-03:** Added vban_sendtext, allowing, for instance, remote control of VoiceMeeter
+* **2018-05-11:** A few improvements about latency in alsa and jack backends
 
 # Future
 
