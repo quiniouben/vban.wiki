@@ -11,6 +11,7 @@ This wiki's first intent is to have a flexible way to give some news and communi
 # Important and latest news
 
 * **2018-05-11:** A few improvements about latency in alsa and jack backends
+* **2018-10-03:** Added vban_sendtext, allowing, for instance, remote control of VoiceMeeter
 
 # Future
 
@@ -18,6 +19,7 @@ We have some ideas of improvements and new features. Don't hesitate to participa
 
 ## Improvements
 
+* vban_send_text: allow piping from stdin
 * implement jack backend for vban_emitter
 * have better latency control for vban_emitter
 * make the jack auto connect optional and better manage the jack daemon startup / stop
@@ -26,7 +28,6 @@ We have some ideas of improvements and new features. Don't hesitate to participa
 ## Ideas
 
 * vban_to_midi / vban_from_midi: similar to receptor and emitter but for midi
-* vban_send_text: send text over vban, either from stdin or from given file
 * config file configuration, with multistream possibilities
 * pulseaudio native sink / source implementations
 
