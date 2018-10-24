@@ -37,3 +37,4 @@ We have some ideas of improvements and new features. Don't hesitate to participa
 * [VBAN-manager](https://github.com/VBAN-manager/VBAN-manager): VBAN Manager is a simple web interface to manage VBAN for Linux
 * [vban-squeeze](https://github.com/markusbuschhoff/vban-squeeze): play VBAN streams on your Squeeze devices
 * [vban2pipe](https://github.com/004helix/vban2pipe): vban to named pipe receptor independent implementation
+* [vban-universal](https://github.com/SystemDisc/vban-universal): a multi-OS application to receive and send streams
