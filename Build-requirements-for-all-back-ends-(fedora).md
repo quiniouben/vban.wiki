@@ -1,0 +1,1 @@
+sudo dnf install jack-audio-connection-kit-devel alsa-lib-devel
